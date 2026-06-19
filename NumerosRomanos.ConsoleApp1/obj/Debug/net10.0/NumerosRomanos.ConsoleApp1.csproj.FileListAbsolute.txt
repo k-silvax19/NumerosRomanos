@@ -1,0 +1,14 @@
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\bin\Debug\net10.0\NumerosRomanos.ConsoleApp1.exe
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\bin\Debug\net10.0\NumerosRomanos.ConsoleApp1.deps.json
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\bin\Debug\net10.0\NumerosRomanos.ConsoleApp1.runtimeconfig.json
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\bin\Debug\net10.0\NumerosRomanos.ConsoleApp1.dll
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\bin\Debug\net10.0\NumerosRomanos.ConsoleApp1.pdb
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.AssemblyInfo.cs
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.dll
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\refint\NumerosRomanos.ConsoleApp1.dll
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.pdb
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\NumerosRomanos.ConsoleApp1.genruntimeconfig.cache
+C:\Users\kauan\Documents\Academia-Do-Programador-FullStack\QuebraCucas\NumerosRomanos\NumerosRomanos.ConsoleApp1\obj\Debug\net10.0\ref\NumerosRomanos.ConsoleApp1.dll
